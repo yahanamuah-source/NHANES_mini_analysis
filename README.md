@@ -1,4 +1,4 @@
-# nhanes-mini-analysis
+# NHANES_mini_analysis
 Self-directed R analysis of NHANES 2017–2018: vigorous work activity and obesity in adults aged 20 and over.
 
 ## Data
