@@ -14,4 +14,4 @@ In this unweighted analysis of NHANES 2017–2018 adults, those who reported vig
 This variable measures vigorous activity at work and not exercise for health, so the result may reflect occupation and related factors, such as income and education, which I did not adjust for. The design is cross-sectional, so it cannot show cause. The analysis is unweighted, so the results describe this sample and not the US population.
 
 ## Next steps
-To use recreational activity and the survey weights to give better confidence intervals.
+Use recreational activity (PAQ650) in place of work activity, and apply the survey weights and design to estimate results for the US population with confidence intervals.
