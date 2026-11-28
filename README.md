@@ -5,13 +5,14 @@ Self-directed R analysis of NHANES 2017–2018: vigorous work activity and obesi
 NHANES 2017–2018 (CDC), files DEMO_J, BMX_J and PAQ_J. Run `analysis.R` to download them into a `data` folder.
 
 ## Methods
-I merged the three files by participant ID, kept adults aged 20 and over with a valid BMI and a yes or no answer on vigorous work activity (PAQ605), and defined obesity as BMI ≥ 30. I used logistic regression, adjusted for age and sex.
+I merged the three files by participant ID, kept adults aged 20 and over with a valid BMI and a yes or no answer on vigorous work activity (PAQ605), recreational activity (PAQ650) and defined obesity as BMI ≥ 30. I used logistic regression, adjusted for age and sex.
 
 ## Finding
 In this unweighted analysis of NHANES 2017–2018 adults, those who reported vigorous work activity had higher odds of obesity than those who did not (OR 1.44, 95% CI 1.26–1.65), after adjusting for age and sex. Men had lower odds of obesity than women (OR 0.78, 95% CI 0.70–0.88), and age showed no clear association.
+Vigorous recreational activity (PAQ650) was associated with lower odds of obesity (OR 0.61, 95% CI 0.53–0.71), after adjusting for age and sex, in contrast to vigorous work activity (OR 1.44, 95% CI 1.26–1.65). The difference suggests that the type of activity matters, and that work activity may reflect occupation and related factors.
 
 ## Limitations
 This variable measures vigorous activity at work and not exercise for health, so the result may reflect occupation and related factors, such as income and education, which I did not adjust for. The design is cross-sectional, so it cannot show cause. The analysis is unweighted, so the results describe this sample and not the US population.
 
 ## Next steps
-Use recreational activity (PAQ650) in place of work activity, and apply the survey weights and design to estimate results for the US population with confidence intervals.
+Apply the survey weights and design to estimate results for the US population with confidence intervals.
