@@ -9,6 +9,7 @@ NHANES 2017–2018 (CDC): demographics (DEMO_J), body measures (BMX_J) and physi
 
 ## Methods
 I merged the files by participant ID and kept adults aged 20 and over with a valid BMI and a yes or no answer on vigorous activity. Obesity was defined as BMI ≥ 30. I ran two logistic regression models, each adjusted for age and sex:
+
 1. Vigorous work activity (PAQ605): 5,169 adults
 2. Vigorous recreational activity (PAQ650): 5,175 adults
 
@@ -19,10 +20,11 @@ Men had lower odds of obesity than women in both models (work model: OR 0.78, 95
 
 ## Figure
 ![Figure 1: Odds ratios for obesity by type of vigorous activity](figure1.png)
-Figure 1 puts the two odds ratios, with their 95% confidence intervals, showing the contrast between the two models in one view. The dashed line marks an odds ratio of 1 (no difference). Work activity sits to the right of the line (higher odds of obesity) and recreational activity sits to the left (lower odds), and neither interval crosses it.
+Figure 1 shows the two odds ratios, with their 95% confidence intervals, on one scale so that the contrast between the two models is visible at a glance. The dashed line marks an odds ratio of 1 (no difference). Work activity sits to the right of the line (higher odds of obesity) and recreational activity sits to the left (lower odds), and neither interval crosses it.
 
 ## Limitations
-1. Vigorous work activity does not measure the person's occupation, so the result may other factors such as income and education, which I did not adjust for.
+
+1. Vigorous work activity reflects the physical demands of a person's job and not exercise as leisure, so the result may reflect occupation and other factors, such as income and education, which I did not adjust for.
 2. The design is cross-sectional, so it cannot show cause. People with obesity may also do less vigorous recreational activity, which would reverse the direction of the link.
 3. The analysis is unweighted, so the results describe this sample and not the US population.
 4. Activity is self-reported.
